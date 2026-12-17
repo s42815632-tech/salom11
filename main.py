@@ -22,7 +22,7 @@ t.speed(0)
 t.bgcolor("black")
 t.color("aqua")
 t.hideturtle()
-for i in range(190):
+for i in range(200):
     t.circle(i-5)
     t.left(5)
 
